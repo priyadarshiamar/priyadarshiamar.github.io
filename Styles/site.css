@@ -1,0 +1,27 @@
+/* Additions to the Offprint theme (offprint.css): profile photo and small tweaks */
+
+.portrait {
+  float: right;
+  width: 16rem;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 6px;
+  margin: 0.35rem 0 1rem 1.6rem;
+}
+
+main h2 { clear: both; }
+
+.pub .title a { color: var(--ink); }
+
+@media (max-width: 36rem) {
+  .portrait {
+    float: none;
+    display: block;
+    width: 100%;
+    max-width: 20rem;
+    margin: 0 0 1.5rem;
+  }
+
+  .masthead nav { line-height: 2.1; }
+}
